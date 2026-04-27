@@ -1,0 +1,6 @@
+{
+  "name": "BoxCricket Live Scorer",
+  "description": "A production-grade, real-time ball-by-ball scoring application for turf cricket matches with live sync and analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
